@@ -7,10 +7,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --test lib/rewriter.test.ts lib/removeBold.test.ts"
+    "test": "node --test lib/rewriter.test.ts lib/removeBold.test.ts lib/removeQuoteMarks.test.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",
+    "lucide-react": "^1.74.0",
     "motion": "^15.0.3",
     "next": "16.5.3",
     "react": "19.3.1",
