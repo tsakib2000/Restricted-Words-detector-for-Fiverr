@@ -1,0 +1,166 @@
+.main {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+  display: grid;
+  gap: 28px;
+}
+
+.main h1 {
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+}
+
+.main h2,
+.bar label {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.option input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+
+.panes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.pane {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.main button,
+.addForm input {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+.main button {
+  cursor: pointer;
+}
+
+.main button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.main button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.pane textarea,
+.output {
+  flex: 1;
+  width: 100%;
+  min-height: 300px;
+  padding: 16px;
+  font: inherit;
+  line-height: 1.6;
+  color: var(--foreground);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.pane textarea {
+  resize: vertical;
+}
+
+.output {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.output mark {
+  background: var(--mark);
+  color: inherit;
+  border-radius: 3px;
+}
+
+.addForm {
+  display: flex;
+  gap: 8px;
+  max-width: 360px;
+  margin-bottom: 8px;
+}
+
+.addForm input {
+  flex: 1;
+  min-width: 0;
+}
+
+.words {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.words li {
+  display: flex;
+  align-items: center;
+  padding-left: 12px;
+  font-size: 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.words li button {
+  padding: 6px 10px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+}
+
+.words li button:hover {
+  color: var(--foreground);
+}
+
+@media (max-width: 720px) {
+  .panes {
+    grid-template-columns: 1fr;
+  }
+
+  .pane textarea,
+  .output {
+    min-height: 200px;
+  }
+}
